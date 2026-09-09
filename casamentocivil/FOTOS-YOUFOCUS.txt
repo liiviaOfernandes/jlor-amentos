@@ -1,0 +1,20 @@
+FOTOS DE REFERÊNCIA — CASAMENTO ALESSANDRA E VITOR
+
+Galeria:
+https://delivery.youfocus.com.br/gallery/c9c22efc-759a-465c-938e-12869fad5473/328928
+
+Imagem indicada:
+https://delivery.youfocus.com.br/viewImage/630a4677-4a83-4555-9898-886cf86a3bf2
+
+Para inserir as fotografias no site, salve as imagens escolhidas dentro da pasta assets usando:
+
+hero.jpg   -> capa principal
+story.jpg  -> seção "Nossa forma de fotografar"
+album.jpg  -> seção do álbum
+final.jpg  -> encerramento
+civil-01.jpg
+civil-02.jpg
+civil-03.jpg
+civil-04.jpg
+
+Os links do YouFocus são páginas da plataforma, não URLs diretas de arquivo JPG.

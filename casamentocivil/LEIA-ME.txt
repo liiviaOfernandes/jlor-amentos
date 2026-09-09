@@ -1,0 +1,24 @@
+JL FOTOGRAFIA — ORÇAMENTO CASAMENTO CIVIL
+
+Arquivo principal: index.html
+
+Adicione suas fotos na pasta assets com estes nomes:
+hero.jpg     -> capa principal
+story.jpg    -> foto vertical da seção sobre a cobertura
+album.jpg    -> foto para destacar o álbum
+final.jpg    -> imagem final
+
+Na grade de portfólio, troque cada placeholder:
+<div class="ph" ...></div>
+por:
+<div class="ph"><img src="assets/civil-01.jpg" alt="Casamento civil"></div>
+
+Pacotes criados como BASE EDITÁVEL:
+Essencial: R$ 450
+Memórias: R$ 650
+Editorial: R$ 1.090
+
+Antes de publicar, ajuste os valores para a tabela oficial da JL.
+
+WhatsApp configurado: 5534992036533
+Instagram: @joselivia.fotografia
